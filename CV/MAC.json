@@ -148,12 +148,6 @@
       },
       {
         "skill": {
-          "name": "Java",
-          "type": "technology"
-        }
-      },
-      {
-        "skill": {
           "name": "JavaScript",
           "type": "technology"
         }
@@ -167,6 +161,12 @@
       {
         "skill": {
           "name": "SQL",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "UiPath",
           "type": "technology"
         }
       }
@@ -269,11 +269,11 @@
         "type": "technology"
       },
       {
-        "name": "Java",
+        "name": "SQL",
         "type": "technology"
       },
       {
-        "name": "SQL",
+        "name": "UiPath",
         "type": "technology"
       }
     ]
